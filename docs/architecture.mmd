@@ -1,0 +1,11 @@
+flowchart TD
+  START --> load_event --> policy_priority_and_sla --> route{Priority?}
+  route -->|P1| page[Immediate owner page simulation]
+  route -->|P2-P4| gather[gather telemetry]
+  route -->|unknown| triage[NEEDS_TRIAGE]
+  page --> gather --> crew[CrewAI diagnosis adapter] --> auto[AutoGen safety review]
+  auto --> gate{Mutation?}
+  gate -->|yes| interrupt[Human approval interrupt]
+  gate -->|no| publish[Idempotent mock update]
+  interrupt --> publish
+  triage --> publish --> END

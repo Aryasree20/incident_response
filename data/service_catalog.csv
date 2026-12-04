@@ -1,0 +1,7 @@
+service,business_tier,primary_owner
+payments,critical,platform-oncall
+orders,critical,commerce-oncall
+identity,critical,identity-oncall
+catalog,standard,catalog-oncall
+warehouse,standard,data-ops
+hr,standard,it-helpdesk

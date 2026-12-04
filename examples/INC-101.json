@@ -1,0 +1,8 @@
+{
+  "incident_id": "INC-101",
+  "priority": "P1",
+  "sla_due": "2026-11-18T09:20:00",
+  "sla_breached": true,
+  "owner": "platform-oncall",
+  "escalation_status": "P1_PAGE_QUEUED"
+}

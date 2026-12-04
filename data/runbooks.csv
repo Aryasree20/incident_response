@@ -1,0 +1,8 @@
+runbook_id,service,symptom,safe_first_action,requires_approval
+RB-01,payments,5xx,Inspect error logs and database health,no
+RB-02,payments,duplicate charge,Freeze automated retries; notify payments owner,yes
+RB-03,identity,SSO failure,Validate identity provider status,no
+RB-04,identity,secret exposure,Escalate security incident and rotate credentials,yes
+RB-05,orders,latency,Inspect dependency latencies,no
+RB-06,catalog,image failure,Check CDN status and origin paths,no
+RB-07,warehouse,sync delay,Inspect last successful checkpoint,no

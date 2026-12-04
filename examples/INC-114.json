@@ -1,0 +1,7 @@
+{
+  "incident_id": "INC-114",
+  "priority": "NEEDS_TRIAGE",
+  "sla_due": null,
+  "owner": "commerce-oncall",
+  "diagnosis_status": "NEEDS_INFORMATION"
+}

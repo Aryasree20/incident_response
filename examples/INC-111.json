@@ -1,0 +1,9 @@
+{
+  "incident_id": "INC-111",
+  "priority": "P1",
+  "sla_due": "2026-11-18T11:45:00",
+  "owner": "identity-oncall",
+  "approval_required": true,
+  "pending_action": "credential rotation",
+  "action_executed": false
+}

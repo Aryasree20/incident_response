@@ -1,0 +1,14 @@
+incident_id,metric,value,unit
+INC-101,5xx_rate,35,%
+INC-101,latency_p95,8200,ms
+INC-103,latency_p95,2800,ms
+INC-104,duplicate_charge_alerts,18,count
+INC-105,image_error_rate,9,%
+INC-106,login_failure_rate,100,%
+INC-107,sync_lag,95,min
+INC-108,db_pool_usage,100,%
+INC-109,email_delay,12,min
+INC-110,5xx_rate,30,%
+INC-111,secret_leak_signals,1,count
+INC-113,retry_rate,800,/min
+INC-115,activation_error_rate,12,%

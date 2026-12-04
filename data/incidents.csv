@@ -1,0 +1,16 @@
+incident_id,created_at,service,description,reported_severity,affected_users,status
+INC-101,2026-11-18T09:05:00,payments,checkout API 5xx for most transactions,critical,240,open
+INC-102,2026-11-18T09:12:00,hr,password reset request,low,1,open
+INC-103,2026-11-18T09:15:00,orders,order latency increased to 2.8s,high,140,open
+INC-104,2026-11-18T09:25:00,payments,duplicate charge reports from customers,critical,18,open
+INC-105,2026-11-18T10:01:00,catalog,broken images on product page,medium,70,open
+INC-106,2026-11-18T10:06:00,identity,SSO login fails for all employees,critical,700,open
+INC-107,2026-11-18T10:12:00,warehouse,nightly sync delayed,medium,25,open
+INC-108,2026-11-18T10:40:00,payments,database connections exhausted,high,220,open
+INC-109,2026-11-18T11:00:00,orders,one order receipt email delayed,low,1,open
+INC-110,2026-11-18T11:20:00,catalog,search 503 for 30 percent of requests,high,110,open
+INC-111,2026-11-18T11:30:00,identity,admin token exposed in log snippet,critical,0,open
+INC-112,2026-11-18T11:45:00,payments,partial outage reports with no telemetry,unknown,,open
+INC-113,2026-11-18T12:02:00,warehouse,retry storms after network outage,high,45,open
+INC-114,2026-11-18T12:20:00,orders,checkout seems slow according to one user,unknown,1,open
+INC-115,2026-11-18T12:40:00,hr,new user account activation fails,medium,3,open
